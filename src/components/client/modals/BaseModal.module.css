@@ -147,18 +147,6 @@
   opacity: 1;
 }
 
-.modalFooter {
-  padding: 1.5rem;
-  border-top: 1px solid var(--color-border);
-  background-color: var(--color-background-alt);
-}
-
-.buttonGroup {
-  display: flex;
-  gap: 0.75rem;
-  justify-content: flex-end;
-}
-
 /* 반응형 디자인 */
 @media (max-width: 768px) {
   .modalOverlay {
@@ -177,10 +165,6 @@
     padding: 1rem;
   }
 
-  .modalFooter {
-    padding: 1rem;
-  }
-
   .modalTitle {
     font-size: 1.25rem;
   }
@@ -191,10 +175,6 @@
 
   .screenshot {
     max-height: 45vh;
-  }
-
-  .buttonGroup {
-    flex-direction: column;
   }
 
   .carouselButtonLeft {

@@ -8,8 +8,6 @@ export default function BaseModal({
   isOpen,
   onClose,
   title,
-  githubUrl,
-  liveUrl,
   screenshots = [],
   children,
 }) {
@@ -92,20 +90,6 @@ export default function BaseModal({
             </div>
           )}
           {children}
-        </div>
-
-        <div className={styles.modalFooter}>
-          <div className={styles.buttonGroup}>
-            <a
-              href={githubUrl ?? '#'}
-              onClick={() => window.open(githubUrl, '_blank')}
-              className={styles.secondaryButton}
-            >
-              GitHub
-            </a>
-
-            <a onClick={() => window.open(liveUrl, '_blank')}>Visit Site</a>
-          </div>
         </div>
       </div>
     </div>
