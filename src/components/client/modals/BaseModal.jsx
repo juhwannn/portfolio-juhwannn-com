@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import styles from './BaseModal.module.css';
 
 export default function BaseModal({
@@ -42,6 +42,14 @@ export default function BaseModal({
           <div>
             <h2 className={styles.modalTitle}>{title}</h2>
           </div>
+          <button
+            type="button"
+            className={styles.closeButton}
+            onClick={onClose}
+            aria-label="닫기"
+          >
+            <X size={20} />
+          </button>
         </div>
 
         <div className={styles.modalBody}>
