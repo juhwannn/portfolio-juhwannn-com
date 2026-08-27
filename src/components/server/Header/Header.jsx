@@ -1,5 +1,6 @@
 import styles from '@/components/server/Header/Header.module.css';
 import DarkModeToggle from '@/components/client/DarkmodeToggle';
+import MobileNav from '@/components/client/MobileNav';
 import Link from 'next/link';
 
 export default function Header() {
@@ -28,6 +29,7 @@ export default function Header() {
         </nav>
         <div className={styles.headerActions}>
           <DarkModeToggle />
+          <MobileNav />
         </div>
       </div>
     </header>

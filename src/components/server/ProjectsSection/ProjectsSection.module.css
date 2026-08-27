@@ -102,10 +102,15 @@
 
 .projectLinks {
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: -0.75rem 0;
 }
 
 .projectLink {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 0;
   font-size: 0.875rem;
   color: var(--project-link-color);
   text-decoration: none;

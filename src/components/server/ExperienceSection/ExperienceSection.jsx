@@ -1,6 +1,7 @@
 import SectionBasic from '@/components/client/sections/SectionBasic';
 import styles from '@/components/server/ExperienceSection/ExperienceSection.module.css';
 import Hr from '@/components/client/Hr';
+import TimelineSubProject from '@/components/client/TimelineSubProject';
 
 export default function ExperienceSection() {
   return (
@@ -49,71 +50,36 @@ export default function ExperienceSection() {
             </div>
             <p className={styles.timelinePosition}>주니어 개발자</p>
             <Hr />
-            <p className={styles.timelineSubtitle}>
-              회사 공식 서비스 웹사이트 및 어드민 개발
-            </p>
 
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>Vue.js</span>
-              <span className={styles.techTag}>Nuxt.js</span>
-              <span className={styles.techTag}>Firebase</span>
-              <span className={styles.techTag}>AWS ECS/ECR/Route 53</span>
-            </div>
+            <TimelineSubProject
+              title="회사 공식 서비스 웹사이트 및 어드민 개발"
+              techs={['Vue.js', 'Nuxt.js', 'Firebase', 'AWS ECS/ECR/Route 53']}
+              items={[
+                '회사 공식 웹사이트 및 어드민 페이지 프론트엔드 개발 전반 담당',
+                'AWS ECS/ECR, Route 53을 이용한 인프라 구성 및 서비스 배포 자동화',
+                'Firebase Realtime Database 연동을 통한 데이터 처리 및 관리',
+                '유지보수 및 기능 추가 작업 병행하며 사용자 피드백 기반 개선 반복 수행',
+                '단독으로 서비스 전체의 초기 개발부터 배포까지 완료',
+                '배포 자동화 및 인프라 설정으로 운영 효율성 향상',
+                'API 문서 도입',
+                '테스트 코드 도입',
+              ]}
+            />
 
-            <ul className={styles.timelineList}>
-              <li>
-                회사 공식 웹사이트 및 어드민 페이지 프론트엔드 개발 전반 담당
-              </li>
-              <li>
-                AWS ECS/ECR, Route 53을 이용한 인프라 구성 및 서비스 배포 자동화
-              </li>
-              <li>
-                Firebase Realtime Database 연동을 통한 데이터 처리 및 관리
-              </li>
-              <li>
-                유지보수 및 기능 추가 작업 병행하며 사용자 피드백 기반 개선 반복
-                수행
-              </li>
-              <li>단독으로 서비스 전체의 초기 개발부터 배포까지 완료</li>
-              <li>배포 자동화 및 인프라 설정으로 운영 효율성 향상</li>
-              <li>API 문서 도입</li>
-              <li>테스트 코드 도입</li>
-            </ul>
-
-            <Hr />
-
-            <p className={styles.timelineSubtitle}>
-              배송 서비스 고도화 및 백엔드 개선
-            </p>
-
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>Node.js</span>
-              <span className={styles.techTag}>MongoDB</span>
-              <span className={styles.techTag}>Mongoose</span>
-              <span className={styles.techTag}>Jest</span>
-              <span className={styles.techTag}>Vue.js</span>
-            </div>
-
-            <ul className={styles.timelineList}>
-              <li>
-                기존 어드민 및 서비스 페이지의 기능 고도화 및 유지보수 주도
-              </li>
-              <li>배송 자동화 로직 및 실시간 배송 추적 기능 구현</li>
-              <li>MongoDB 기반 데이터 모델링 및 API 서버 설계</li>
-              <li>
-                Mongoose 쿼리를 Query Builder 스타일로 포팅하여 개발 생산성 향상
-              </li>
-              <li>테스트 코드 도입 및 테스트 환경 구축</li>
-              <li>테스트 커버리지 85% 이상 유지하며 서비스 안정성 확보</li>
-              <li>
-                반복되는 백엔드 쿼리 구조 개선으로 코드 재사용성과 유지보수성
-                향상
-              </li>
-              <li>
-                실시간 배송 추적 기능 도입으로 고객 응대 시간 단축 및 만족도
-                개선
-              </li>
-            </ul>
+            <TimelineSubProject
+              title="배송 서비스 고도화 및 백엔드 개선"
+              techs={['Node.js', 'MongoDB', 'Mongoose', 'Jest', 'Vue.js']}
+              items={[
+                '기존 어드민 및 서비스 페이지의 기능 고도화 및 유지보수 주도',
+                '배송 자동화 로직 및 실시간 배송 추적 기능 구현',
+                'MongoDB 기반 데이터 모델링 및 API 서버 설계',
+                'Mongoose 쿼리를 Query Builder 스타일로 포팅하여 개발 생산성 향상',
+                '테스트 코드 도입 및 테스트 환경 구축',
+                '테스트 커버리지 85% 이상 유지하며 서비스 안정성 확보',
+                '반복되는 백엔드 쿼리 구조 개선으로 코드 재사용성과 유지보수성 향상',
+                '실시간 배송 추적 기능 도입으로 고객 응대 시간 단축 및 만족도 개선',
+              ]}
+            />
           </div>
         </div>
         <div className={styles.timelineItem}>
@@ -151,95 +117,73 @@ export default function ExperienceSection() {
             </div>
             <p className={styles.timelinePosition}>솔루션개발팀/선임연구원</p>
             <Hr />
-            <p className={styles.timelineSubtitle}>
-              기존 솔루션 유지보수 및 기능 고도화
-            </p>
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>jQuery</span>
-              <span className={styles.techTag}>Javascript</span>
-              <span className={styles.techTag}>SQL</span>
-            </div>
-            <ul className={styles.timelineList}>
-              <li>벤더사 페이지 및 통계 차트 등 UI/UX 개선 작업 수행</li>
-              <li>SQL 쿼리 최적화 (응답 시간 10초 → 2초로 개선)</li>
-              <li>다양한 브라우저 호환성 확보 (특히 구버전 IE 지원)</li>
-              <li>
-                기존 jQuery 기반 로직을 Vanilla JS로 리팩토링하여 유지보수성과
-                속도 개선
-              </li>
-            </ul>
-            <Hr />
-            <p className={styles.timelineSubtitle}>
-              외주 프로젝트 개발 (Node.js + React 기반)
-            </p>
-            <ul className={styles.timelineList}>
-              <div className={styles.projectTech}>
-                <span className={styles.techTag}>Express.js</span>
-                <span className={styles.techTag}>Next.js</span>
-                <span className={styles.techTag}>React</span>
-                <span className={styles.techTag}>styled-components</span>
-                <span className={styles.techTag}>React Hooks</span>
-                <span className={styles.techTag}>Swagger</span>
-              </div>
-              <li>SPA + SSR 아키텍처 기반 프론트엔드 구현 (Next.js)</li>
-              <li>React Hooks를 적극 활용한 상태 관리</li>
-              <li>styled-components를 통한 디자인 시스템 구성</li>
-              <li>Swagger를 활용한 API 문서화</li>
-              <li>
-                클라이언트와 소통하며 처음부터 끝까지 참여한 첫 외주 프로젝트
-                성공적으로 런칭
-              </li>
-            </ul>
-            <Hr />
-            <p className={styles.timelineSubtitle}>
-              외주 프로젝트 고도화 (CI/CD + 테스트 환경 구축)
-            </p>
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>Express.js</span>
-              <span className={styles.techTag}>Next.js</span>
-              <span className={styles.techTag}>styled-components</span>
-              <span className={styles.techTag}>React Hooks</span>
-              <span className={styles.techTag}>Docker</span>
-              <span className={styles.techTag}>GitHub Actions</span>
-            </div>
-            <ul className={styles.timelineList}>
-              <li>TDD 기반 개발 환경 구축 및 테스트 코드 도입</li>
-              <li>
-                Docker 기반 개발 환경 및 Github Actions를 통한 CI/CD 자동화
-              </li>
-              <li>ORM 도입을 통한 DB 연동 로직 개선 및 유지보수성 향상</li>
-            </ul>
-            <Hr />
-            <p className={styles.timelineSubtitle}>
-              기존 솔루션 리뉴얼 프로젝트
-            </p>
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>Next.js</span>
-              <span className={styles.techTag}>Node.js</span>
-            </div>
-            <ul className={styles.timelineList}>
-              <li>
-                기존 JSP 기반 레거시 솔루션을 Node.js 기반으로 전면 리뉴얼
-              </li>
-              <li>프론트엔드는 Next.js로 구현, MSA 아키텍처 적용</li>
-              <li>사용자 흐름을 고려한 클린 UI 구성</li>
-            </ul>
-            <Hr />
-            <p className={styles.timelineSubtitle}>
-              병원 데이터 기반 신규 솔루션 개발
-            </p>
-            <div className={styles.projectTech}>
-              <span className={styles.techTag}>Next.js</span>
-              <span className={styles.techTag}>Node.js</span>
-              <span className={styles.techTag}>Elasticsearch</span>
-            </div>
-            <ul className={styles.timelineList}>
-              <li>병원 데이터에 기반한 의료 분석 시스템 설계 및 개발 </li>
-              <li>Elasticsearch 기반 검색 시스템 구현 </li>
-              <li>
-                Elastic 엔지니어와 협업하여 효율적인 인덱스/쿼리 구조 설계
-              </li>
-            </ul>
+
+            <TimelineSubProject
+              title="기존 솔루션 유지보수 및 기능 고도화"
+              techs={['jQuery', 'Javascript', 'SQL']}
+              items={[
+                '벤더사 페이지 및 통계 차트 등 UI/UX 개선 작업 수행',
+                'SQL 쿼리 최적화 (응답 시간 10초 → 2초로 개선)',
+                '다양한 브라우저 호환성 확보 (특히 구버전 IE 지원)',
+                '기존 jQuery 기반 로직을 Vanilla JS로 리팩토링하여 유지보수성과 속도 개선',
+              ]}
+            />
+
+            <TimelineSubProject
+              title="외주 프로젝트 개발 (Node.js + React 기반)"
+              techs={[
+                'Express.js',
+                'Next.js',
+                'React',
+                'styled-components',
+                'React Hooks',
+                'Swagger',
+              ]}
+              items={[
+                'SPA + SSR 아키텍처 기반 프론트엔드 구현 (Next.js)',
+                'React Hooks를 적극 활용한 상태 관리',
+                'styled-components를 통한 디자인 시스템 구성',
+                'Swagger를 활용한 API 문서화',
+                '클라이언트와 소통하며 처음부터 끝까지 참여한 첫 외주 프로젝트 성공적으로 런칭',
+              ]}
+            />
+
+            <TimelineSubProject
+              title="외주 프로젝트 고도화 (CI/CD + 테스트 환경 구축)"
+              techs={[
+                'Express.js',
+                'Next.js',
+                'styled-components',
+                'React Hooks',
+                'Docker',
+                'GitHub Actions',
+              ]}
+              items={[
+                'TDD 기반 개발 환경 구축 및 테스트 코드 도입',
+                'Docker 기반 개발 환경 및 Github Actions를 통한 CI/CD 자동화',
+                'ORM 도입을 통한 DB 연동 로직 개선 및 유지보수성 향상',
+              ]}
+            />
+
+            <TimelineSubProject
+              title="기존 솔루션 리뉴얼 프로젝트"
+              techs={['Next.js', 'Node.js']}
+              items={[
+                '기존 JSP 기반 레거시 솔루션을 Node.js 기반으로 전면 리뉴얼',
+                '프론트엔드는 Next.js로 구현, MSA 아키텍처 적용',
+                '사용자 흐름을 고려한 클린 UI 구성',
+              ]}
+            />
+
+            <TimelineSubProject
+              title="병원 데이터 기반 신규 솔루션 개발"
+              techs={['Next.js', 'Node.js', 'Elasticsearch']}
+              items={[
+                '병원 데이터에 기반한 의료 분석 시스템 설계 및 개발',
+                'Elasticsearch 기반 검색 시스템 구현',
+                'Elastic 엔지니어와 협업하여 효율적인 인덱스/쿼리 구조 설계',
+              ]}
+            />
           </div>
         </div>
       </div>
