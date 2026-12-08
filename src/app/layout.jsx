@@ -1,7 +1,6 @@
 import { Noto_Sans_KR } from 'next/font/google';
 import '@/styles/globals.css';
 import Header from '@/components/server/Header/Header';
-import { Analytics } from '@vercel/analytics/next';
 import { TRACKER_SCRIPT } from '@/lib/tracker';
 
 const notoSansKR = Noto_Sans_KR({
@@ -46,7 +45,6 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
         {children}
-        <Analytics />
       </body>
     </html>
   );
