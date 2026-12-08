@@ -2,6 +2,7 @@ import { Noto_Sans_KR } from 'next/font/google';
 import '@/styles/globals.css';
 import Header from '@/components/server/Header/Header';
 import { Analytics } from '@vercel/analytics/next';
+import { TRACKER_SCRIPT } from '@/lib/tracker';
 
 const notoSansKR = Noto_Sans_KR({
   subsets: ['latin'],
@@ -39,6 +40,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="ko" className={notoSansKR.className}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: TRACKER_SCRIPT }} />
+      </head>
       <body>
         <Header />
         {children}

@@ -116,6 +116,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setChickenBotModal(true)}
                 className={styles.projectLink}
               >
@@ -170,6 +171,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setDesignModal(true)}
                 className={styles.projectLink}
               >
@@ -231,6 +233,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setBlogModal(true)}
                 className={styles.projectLink}
               >
@@ -292,6 +295,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setPortfolioModal(true)}
                 className={styles.projectLink}
               >
@@ -345,6 +349,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setYoutubeLabelModal(true)}
                 className={styles.projectLink}
               >
@@ -409,6 +414,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setAvocadoVaporModal(true)}
                 className={styles.projectLink}
               >
@@ -472,6 +478,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setWepairModal(true)}
                 className={styles.projectLink}
               >
@@ -542,6 +549,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setCodewiseModal(true)}
                 className={styles.projectLink}
               >
@@ -604,6 +612,7 @@ export default function ProjectsSection() {
                 Visit Site
               </a>
               <a
+                data-track="project-open"
                 onClick={(e) => setItlogModal(true)}
                 className={styles.projectLink}
               >
