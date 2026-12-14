@@ -25,8 +25,8 @@ export default function ContactSection() {
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
           </div>
-          <a href="mailto:algorithm123@naver.com" className={styles.contactLink}>
-            algorithm123@naver.com
+          <a href="mailto:juhwannn95@gmail.com" className={styles.contactLink}>
+            juhwannn95@gmail.com
           </a>
         </div>
         <div className={styles.contactItem}>
